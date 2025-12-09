@@ -1,0 +1,147 @@
+[
+  {
+    "name": "Яйцо",
+    "caloriesPer100g": 155,
+    "weight": 50
+  },
+  {
+    "name": "Молоко",
+    "caloriesPer100g": 42,
+    "weight": 100
+  },
+  {
+    "name": "Соль",
+    "caloriesPer100g": 0,
+    "weight": 5
+  },
+  {
+    "name": "Хлеб",
+    "caloriesPer100g": 265,
+    "weight": 30
+  },
+  {
+    "name": "Ветчина",
+    "caloriesPer100g": 145,
+    "weight": 30
+  },
+  {
+    "name": "Сыр",
+    "caloriesPer100g": 400,
+    "weight": 20
+  },
+  {
+    "name": "Овсяные хлопья",
+    "caloriesPer100g": 389,
+    "weight": 40
+  },
+  {
+    "name": "Вода",
+    "caloriesPer100g": 0,
+    "weight": 100
+  },
+  {
+    "name": "Сахар",
+    "caloriesPer100g": 387,
+    "weight": 10
+  },
+  {
+    "name": "Куриное филе",
+    "caloriesPer100g": 165,
+    "weight": 150
+  },
+  {
+    "name": "Салат Айсберг",
+    "caloriesPer100g": 14,
+    "weight": 50
+  },
+  {
+    "name": "Помидор",
+    "caloriesPer100g": 18,
+    "weight": 120
+  },
+  {
+    "name": "Гренки",
+    "caloriesPer100g": 407,
+    "weight": 15
+  },
+  {
+    "name": "Соус Цезарь",
+    "caloriesPer100g": 290,
+    "weight": 25
+  },
+  {
+    "name": "Огурец",
+    "caloriesPer100g": 16,
+    "weight": 100
+  },
+  {
+    "name": "Рис",
+    "caloriesPer100g": 330,
+    "weight": 80
+  },
+  {
+    "name": "Гречка",
+    "caloriesPer100g": 313,
+    "weight": 80
+  },
+  {
+    "name": "Картофель",
+    "caloriesPer100g": 77,
+    "weight": 150
+  },
+  {
+    "name": "Лук репчатый",
+    "caloriesPer100g": 40,
+    "weight": 70
+  },
+  {
+    "name": "Морковь",
+    "caloriesPer100g": 41,
+    "weight": 80
+  },
+  {
+    "name": "Оливковое масло",
+    "caloriesPer100g": 884,
+    "weight": 10
+  },
+  {
+    "name": "Подсолнечное масло",
+    "caloriesPer100g": 884,
+    "weight": 10
+  },
+  {
+    "name": "Макароны",
+    "caloriesPer100g": 371,
+    "weight": 80
+  },
+  {
+    "name": "Кетчуп",
+    "caloriesPer100g": 112,
+    "weight": 20
+  },
+  {
+    "name": "Майонез",
+    "caloriesPer100g": 680,
+    "weight": 20
+  },
+  {
+    "name": "Бекон",
+    "caloriesPer100g": 541,
+    "weight": 30
+  },
+  {
+    "name": "Капуста",
+    "caloriesPer100g": 25,
+    "weight": 120
+  },
+  {
+    "name": "Банан",
+    "caloriesPer100g": 89,
+    "weight": 120
+  },
+  {
+    "name": "Яблоко",
+    "caloriesPer100g": 52,
+    "weight": 150
+  }
+]

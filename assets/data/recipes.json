@@ -1,0 +1,82 @@
+[
+{
+"id": "r1",
+"name": "Паста карбонара",
+"description": "Классическая паста с беконом, яйцами и пармезаном.",
+"imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Carbonara.jpg",
+"ingredients": [
+{ "name": "Спагетти", "caloriesPer100g": 158, "weight": 150 },
+{ "name": "Бекон", "caloriesPer100g": 541, "weight": 50 },
+{ "name": "Парmezан", "caloriesPer100g": 431, "weight": 20 },
+{ "name": "Яйцо", "caloriesPer100g": 155, "weight": 60 }
+],
+"steps": [
+"Отварите спагетти до al dente.",
+"Обжарьте бекон до хрустящей корочки.",
+"Смешайте яйца и тёртый пармезан.",
+"Соедините спагетти с беконом и снимите с огня, добавьте яичную смесь и быстро перемешайте."
+]
+},
+{
+"id": "r2",
+"name": "Овощной салат",
+"description": "Лёгкий салат из свежих овощей.",
+"imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Vegetable_salad.jpg",
+"ingredients": [
+{ "name": "Помидор", "caloriesPer100g": 18, "weight": 100 },
+{ "name": "Огурец", "caloriesPer100g": 15, "weight": 100 },
+{ "name": "Оливковое масло", "caloriesPer100g": 884, "weight": 10 },
+{ "name": "Лук", "caloriesPer100g": 40, "weight": 30 }
+],
+"steps": [
+"Порежьте овощи.",
+"Добавьте масло и приправы по вкусу.",
+"Перемешайте и подавайте."]
+},
+{
+"id": "r3",
+"name": "Омлет с овощами",
+"description": "Быстрый омлет с овощами на завтрак.",
+"imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Omelette.jpg",
+"ingredients": [
+{ "name": "Яйцо", "caloriesPer100g": 155, "weight": 120 },
+{ "name": "Молоко", "caloriesPer100g": 42, "weight": 50 },
+{ "name": "Перец", "caloriesPer100g": 31, "weight": 50 }
+],
+"steps": [
+"Взбейте яйца с молоком.",
+"Добавьте мелко нарезанные овощи.",
+"Обжарьте на сковороде до готовности."
+]
+},
+{
+"id": "r4",
+"name": "Курица гриль",
+"description": "Запечённая куриная грудка с травами.",
+"imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Grilled_chicken.jpg",
+"ingredients": [
+{ "name": "Куриная грудка", "caloriesPer100g": 165, "weight": 200 },
+{ "name": "Масло", "caloriesPer100g": 884, "weight": 10 },
+{ "name": "Соль", "caloriesPer100g": 0, "weight": 2 }
+],
+"steps": [
+"Замаринуйте курицу в травах.",
+"Запекайте в духовке или на гриле до готовности."
+]
+},
+{
+"id": "r5",
+"name": "Бутерброд с авокадо",
+"description": "Простой и быстрый бутерброд с авокадо.",
+"imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Avocado_toast.jpg",
+"ingredients": [
+{ "name": "Хлеб", "caloriesPer100g": 265, "weight": 60 },
+{ "name": "Авокадо", "caloriesPer100g": 160, "weight": 80 }
+],
+"steps": [
+"Поджарьте хлеб.",
+"Разомните авокадо и нанесите на хлеб.",
+"Посолите и подавайте."
+]
+}
+]
